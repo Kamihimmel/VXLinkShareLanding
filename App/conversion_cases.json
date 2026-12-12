@@ -1,5 +1,40 @@
 [
   {
+    "name": "Bilibili new short host",
+    "input": "https://bili2233.cn/Wrd3kLv",
+    "expected": "https://vxb23.tv/Wrd3kLv",
+    "expectedSiteKey": "bilibili",
+    "expectedChanged": true
+  },
+  {
+    "name": "Bilibili share caption",
+    "input": "【量产磁轴里最客制化的一集！QK60HE-珍珠白体验分享-哔哩哔哩】 https://bili2233.cn/Wrd3kLv",
+    "expected": "【量产磁轴里最客制化的一集！QK60HE-珍珠白体验分享-哔哩哔哩】 https://vxb23.tv/Wrd3kLv",
+    "expectedSiteKey": "bilibili",
+    "expectedChanged": true
+  },
+  {
+    "name": "Bilibili short tracking",
+    "input": "https://bili2233.cn/Wrd3kLv?share_source=copy_link&p=2&t=11",
+    "expected": "https://vxb23.tv/Wrd3kLv?p=2&t=11",
+    "expectedSiteKey": "bilibili",
+    "expectedChanged": true
+  },
+  {
+    "name": "Bilibili old short host",
+    "input": "https://b23.tv/Wrd3kLv",
+    "expected": "https://vxb23.tv/Wrd3kLv",
+    "expectedSiteKey": "bilibili",
+    "expectedChanged": true
+  },
+  {
+    "name": "Bilibili clean gateway",
+    "input": "https://vxb23.tv/Wrd3kLv",
+    "expected": "https://vxb23.tv/Wrd3kLv",
+    "expectedSiteKey": "bilibili",
+    "expectedChanged": false
+  },
+  {
     "name": "Facebook converts to facebed and removes tracking",
     "input": "https://www.facebook.com/share/p/1LauEmKPkU/?mibextid=wwXIfr&utm_source=share",
     "expected": "https://facebed.com/share/p/1LauEmKPkU"

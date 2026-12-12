@@ -66,6 +66,7 @@ for (const item of cases) {
 }
 
 const disabledCases = [
+  ["siteBilibili", "https://bili2233.cn/Wrd3kLv"],
   ["siteFacebook", "https://facebook.com/share/p/1?mibextid=track"],
   ["siteInstagram", "https://instagram.com/reel/ABC?igsh=track"],
   ["siteYouTube", "https://youtu.be/abc?si=track"],
